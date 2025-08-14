@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vinay Sunkari — Data Analyst / BI</title>
+<meta name="description" content="Portfolio of Vinay Sunkari — Data Analyst skilled in Power BI, SQL, Python, AWS. Accessible, single‑file site.">
+<style>
+  :root{
+    --bg:#0b1220;--bg2:#0f172a;--glass:rgba(255,255,255,.06);--card:rgba(255,255,255,.08);
+    --text:#e5e7eb;--muted:#cbd5e1;--accent:#7c3aed;--accent2:#22d3ee;--ok:#22c55e;--warn:#f59e0b;
+    --border:rgba(255,255,255,.12);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:radial-gradient(1000px 600px at 80% -20%,rgba(124,58,237,.25),transparent),linear-gradient(180deg,var(--bg),var(--bg2));color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,"Noto Sans",sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:40;backdrop-filter:blur(8px);background:linear-gradient(180deg,rgba(11,18,32,.8),transparent);border-bottom:1px solid var(--border)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800}
+  .dot{width:12px;height:12px;border-radius:999px;background:conic-gradient(from 180deg,var(--accent),var(--accent2));box-shadow:0 0 18px var(--accent)}
+  nav a{font-size:.95rem;margin-left:14px;opacity:.9;text-decoration:none;padding:.35rem .6rem;border-radius:10px}
+  nav a:hover{background:var(--glass);opacity:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--border);background:var(--glass);text-decoration:none;font-weight:700}
+  .btn-cta{border-color:transparent;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#081225}
+  .btn-ghost:hover{background:var(--card)}
+  main section{padding:52px 0}
+  h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:.25rem 0 1rem}
+  h2{font-size:clamp(22px,3.2vw,28px);margin:0 0 16px}
+  .lead{color:var(--muted);max-width:860px}
+  /* Hero */
+  .hero{position:relative;overflow:hidden}
+  .glow{position:absolute;inset:auto -20% -40% auto;height:420px;width:420px;background:radial-gradient(closest-side,rgba(34,211,238,.25),transparent 70%);filter:blur(30px);pointer-events:none}
+  /* Badges / chips */
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{padding:6px 10px;border:1px solid var(--border);background:var(--glass);border-radius:999px;font-size:.85rem}
+  .chip.ok{border-color:rgba(34,197,94,.35);background:rgba(34,197,94,.12)}
+  /* Cards and grids */
+  .grid{display:grid;gap:16px}
+  .g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:900px){.g-2,.g-3{grid-template-columns:1fr}}
+  .card{background:var(--glass);border:1px solid var(--border);border-radius:14px;padding:16px}
+  .metric{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:16px;border-radius:14px;border:1px dashed var(--border);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02))}
+  .metric .num{font-weight:900;font-size:clamp(24px,4vw,36px);background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  /* Experience timeline */
+  .timeline{position:relative;padding-left:18px}
+  .timeline:before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--accent),transparent)}
+  .t-item{position:relative;margin:0 0 18px 0}
+  .t-item:before{content:"";position:absolute;left:-2px;top:.45rem;width:10px;height:10px;border-radius:999px;background:linear-gradient(180deg,var(--accent),var(--accent2));box-shadow:0 0 10px var(--accent)}
+  .muted{color:#9fb2cf}
+  ul{margin:10px 0 0 18px;padding:0}
+  li{margin:6px 0}
+  /* Project cards */
+  .proj{transition:transform .2s ease, box-shadow .2s ease}
+  .proj:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.25)}
+  /* Footer */
+  footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color:var(--muted)}
+  /* Tiny interactions */
+  .fade-in{opacity:0;transform:translateY(10px);animation:in .6s .1s forwards}
+  @keyframes in{to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><span class="dot"></span><span>Vinay Sunkari</span></div>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="btn btn-cta" href="Vinay_Sunkari.pdf" download aria-label="Download Resume">Download Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="about" class="hero">
+    <div class="wrap">
+      <div class="glow" aria-hidden="true"></div>
+      <p class="chips" style="margin:10px 0 8px">
+        <span class="chip">Data Analyst</span>
+        <span class="chip">Business Intelligence</span>
+        <span class="chip">Analytics Engineering</span>
+        <span class="chip ok">Open to Relocation</span>
+      </p>
+      <h1 class="fade-in">Turning complex data into <span style="background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent">actionable insights</span></h1>
+      <p class="lead">Analytical and results‑driven <strong>Data Analyst</strong> with <strong>4+ years</strong> experience designing interactive dashboards, writing optimized SQL, and running statistical analyses. I build scalable BI solutions with <strong>Power BI, SQL, Python</strong>, and <strong>AWS</strong> to help teams decide faster and smarter.</p>
+      <div style="margin-top:18px" class="chips">
+        <a class="btn btn-cta" href="#contact">Contact Me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/Vinay-Sunkari" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="Vinay_Sunkari.pdf" download>Resume PDF</a>
+      </div>
+      <div class="grid g-3" style="margin-top:24px">
+        <div class="metric"><span class="num">45% faster</span><span class="muted">ETL processing after Python/SQL optimizations</span></div>
+        <div class="metric"><span class="num">60% runtime ↓</span><span class="muted">from SQL tuning and model redesign</span></div>
+        <div class="metric"><span class="num">26% cost ↓</span><span class="muted">Ops expense reduction via CRM insights</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="grid g-2">
+        <div class="card">
+          <div class="timeline">
+            <div class="t-item">
+              <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+                <strong>Data Analyst — Ancile Inc</strong>
+                <span class="muted">Oct 2024 – Present • Remote, USA</span>
+              </div>
+              <ul>
+                <li>Automated ETL with <strong>Python</strong> & <strong>SQL</strong> across <strong>Redshift</strong>, <strong>Oracle</strong>, and APIs; processing time ↓ <strong>45%</strong>.</li>
+                <li>Built exec dashboards in <strong>QuickSight</strong> & <strong>Power BI</strong>; standardized KPI definitions.</li>
+                <li>Data governance & quality framework; ensured consistency and <strong>HIPAA</strong> compliance.</li>
+              </ul>
+            </div>
+            <div class="t-item">
+              <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+                <strong>Data Analyst — Urban Rebox</strong>
+                <span class="muted">May 2021 – Jun 2023 • Hyderabad, India</span>
+              </div>
+              <ul>
+                <li>Investigated anomalies and abuse patterns in CRM data using <strong>SQL</strong> & <strong>Python</strong>.</li>
+                <li>Trust & Safety dashboards in <strong>Tableau</strong>/<strong>Power BI</strong> for quality oversight.</li>
+                <li>Integrated <strong>Salesforce</strong>; led Agile sprints with Jira for timely delivery.</li>
+              </ul>
+            </div>
+            <div class="t-item">
+              <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+                <strong>Data Analyst – Marketing — Byju’s</strong>
+                <span class="muted">Jan 2020 – Apr 2021 • Hyderabad, India</span>
+              </div>
+              <ul>
+                <li>Statistical analysis & predictive modeling of campaign performance.</li>
+                <li>Surfaced anomalies via <strong>Tableau</strong> & <strong>PostgreSQL</strong> for targeted engagement.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 8px">ATS Highlights</h3>
+          <div class="chips">
+            <span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span>
+            <span class="chip">Python</span><span class="chip">QuickSight</span><span class="chip">A/B Testing</span>
+            <span class="chip">Redshift</span><span class="chip">Snowflake</span><span class="chip">Oracle</span>
+            <span class="chip">Data Modeling</span><span class="chip">ETL/ELT</span><span class="chip">Forecasting</span>
+            <span class="chip">Azure</span><span class="chip">Kubernetes</span><span class="chip">Salesforce</span>
+          </div>
+          <div style="height:10px"></div>
+          <h3 style="margin:8px 0">What I Bring</h3>
+          <ul>
+            <li>End‑to‑end analytics: ingestion → modeling → visualization → decision.</li>
+            <li>Clear stakeholder communication and crisp executive storytelling.</li>
+            <li>Bias for action with reproducible notebooks and versioned SQL.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <h2>Selected Projects</h2>
+      <div class="grid g-2">
+        <article class="card proj">
+          <h3 style="margin:0 0 6px">Search Quality Assessment Dashboard</h3>
+          <p class="muted">Simulation dashboard surfacing abusive content flags across mock queries with automated signals for repetition, density, and flagged terms.</p>
+          <div class="chips" style="margin-top:8px"><span class="chip">Dashboards</span><span class="chip">Signals</span><span class="chip">Analytics</span></div>
+        </article>
+        <article class="card proj">
+          <h3 style="margin:0 0 6px">Weather Forecasting via ML</h3>
+          <p class="muted">Predictive model in Python (linear regression) showcasing feature engineering on semi‑structured data and evaluation with MAE/R².</p>
+          <div class="chips" style="margin-top:8px"><span class="chip">Python</span><span class="chip">Regression</span><span class="chip">ML</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="grid g-3">
+        <div class="card">
+          <strong>Analytics & Visualization</strong>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span>
+            <span class="chip">QuickSight</span><span class="chip">Google Analytics</span>
+          </div>
+        </div>
+        <div class="card">
+          <strong>Programming & Querying</strong>
+          <div class="chips" style="margin-top:8px"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">R</span></div>
+        </div>
+        <div class="card">
+          <strong>Data Platforms & Tools</strong>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip">Redshift</span><span class="chip">Snowflake</span><span class="chip">MySQL</span>
+            <span class="chip">NoSQL</span><span class="chip">Oracle</span><span class="chip">Informatica</span>
+            <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Kubernetes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <h2>Education & Certifications</h2>
+      <div class="grid g-2">
+        <div class="card">
+          <strong>M.S. — Information Technology Management</strong>
+          <div class="muted">Belhaven University • Jun 2023 – Aug 2024 • Jackson, MS</div>
+        </div>
+        <div class="card">
+          <strong>Certifications</strong>
+          <ul>
+            <li>Developing Applications in Python on AWS</li>
+            <li>Google Project Management Certificate</li>
+            <li>Cisco Data Analytics Essentials</li>
+            <li>Power BI Essential Training (LinkedIn)</li>
+            <li>Databases • Scrum Master • Kinaxis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:sunkarivinay1998@gmail.com">sunkarivinay1998@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+14083246214">+1 (408) 324‑6214</a></p>
+        <p><strong>Location:</strong> Frisco, TX • Open to relocate</p>
+        <p><strong>Resume:</strong> <a href="Vinay_Sunkari.pdf" download>Download PDF</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/Vinay-Sunkari" target="_blank" rel="noopener">linkedin.com/in/Vinay-Sunkari</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Vinay Sunkari • Built with HTML + CSS
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Add shadow to header on scroll for subtle depth
+  const header = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    header.style.boxShadow = window.scrollY > 10 ? '0 8px 24px rgba(0,0,0,.25)' : 'none';
+  });
+</script>
+</body>
+</html>
